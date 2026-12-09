@@ -19,6 +19,7 @@ programmation-analyse-python-projet/
 ├── .gitignore                       # Ignored cache, environment, and temporary files
 ├── README.md                        # Project documentation
 └── requirements.txt                 # Python package dependencies
+```
 
 ## Getting Started
 
@@ -26,6 +27,14 @@ programmation-analyse-python-projet/
    ```bash
    conda create -n lbs-python python=3.11 -y && conda activate lbs-python
 
-pip install -r requirements.txt
-python src/train.py
-jupyter notebook notebooks/presentation_iris.ipynb
+2. **Install packages**
+   ``` 
+   bash pip install -r requirements.txt
+
+3. **Run the python script**
+   ```bash
+   python src/train.py
+
+4. **Start the notebook**
+   ```bash
+   jupyter notebook
